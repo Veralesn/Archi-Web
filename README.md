@@ -6,5 +6,5 @@
 
 HTML и CSS    
 
-<code>[Archi Web portfolio_5](veralesn.github.io/Archi-Web/)
+<code>[Archi Web portfolio_5](https://veralesn.github.io/Archi-Web/)
 </code>
